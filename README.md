@@ -2,15 +2,18 @@ I'm a mechanical engineer in Lisbon, finishing a PhD at Técnico. My thesis is o
 
 Outside the lab I build things I wish existed.
 
-[Caractr](https://github.com/RRAlex96/Caractr) started because buying a used car in Portugal is a mess of guesswork. It recommends models from a few questions about how you live, and tells you whether a listing is priced fairly against similar cars. It ran at [caractr.pt](https://caractr.pt) through most of 2026. I've since stopped working on it, and the README explains why.
+Caractr started because buying a used car in Portugal is a mess of guesswork. It recommends models from a few questions about how you live, and tells you whether a listing is priced fairly against similar cars. It ran at caractr.pt through most of 2026. I've since stopped working on it, and the README explains why.
 
-[Observatório do Biometano](https://github.com/RRAlex96/observatorio-biometano) tracks every biomethane project in Portugal against the 2030 target. Each number links to the public document it came from, because I couldn't find anywhere that did that. You can see it at [rralex96.github.io/observatorio-biometano](https://rralex96.github.io/observatorio-biometano/).
+Observatório do Biometano tracks every biomethane project in Portugal against the 2030 target. Each number links to the public document it came from, because I couldn't find anywhere that did that. You can see it at rralex96.github.io/observatorio-biometano.
 
 I build these with Claude Code. The direction, the data rules and the checks are mine.
 
-Papers, if you're curious:
-- [Numerical modelling of the CNT growth region in premixed impinging flames](https://www.sciencedirect.com/science/article/pii/S2590123026038879) (2026)
-- [Resistive hydrogen sensors based on carbon nanotubes: a review](https://www.sciencedirect.com/science/article/abs/pii/S0924424724000062) (2024)
-- [Electric field assisted mass production of carbon nanotubes on 303L stainless steel](https://doi.org/10.1016/j.diamond.2021.108274) (2021)
+When I'm not at a computer I'm usually designing parts for my car and taking it somewhere it probably shouldn't go.
 
-Best way to reach me is [LinkedIn](https://www.linkedin.com/in/alexandre-vaz-gamboa).
+Papers, if you're curious:
+
+Numerical modelling of the CNT growth region in premixed impinging flames (2026)
+Resistive hydrogen sensors based on carbon nanotubes: a review (2024)
+Electric field assisted mass production of carbon nanotubes on 303L stainless steel (2021)
+
+Best way to reach me is LinkedIn.
